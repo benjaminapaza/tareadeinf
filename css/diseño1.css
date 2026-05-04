@@ -1,0 +1,57 @@
+body
+{
+    background-color: #1A0033;
+}
+.titulo {
+    color: #FFCC00; 
+    font-size: 65px; 
+    text-align: center;
+    text-shadow: 4px 4px 0px #E60073; 
+    padding: 15px 0; 
+}
+.caja {
+    width: auto; /* Que se ajuste al texto */
+    min-width: 100px;
+    height: auto;
+    background-color: #E60073; /* Magenta */
+    border: 2px solid #FFCC00; /* Borde dorado */
+    border-radius: 5px;
+    transition: 0.3s; /* Para que el cambio de color sea suave */
+}
+
+.caja a {
+    color: white;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    padding: 8px;
+}
+
+.caja:hover {
+    background-color: #FFCC00; /* Cambia a dorado al pasar el mouse */
+    transform: scale(1.1); /* Se hace un poquito más grande */
+}
+
+.caja:hover a {
+    color: #1A0033; /* Letras oscuras cuando el fondo es dorado */
+}
+section {
+    background-color: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente */
+    color: #F0F0F0; /* Blanco suave */
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    line-height: 1.8; /* Espaciado entre líneas */
+    padding: 30px;
+    margin: 15px;
+    text-align: justify;
+    border-left: 5px solid #FFCC00; /* Detalle elegante a la izquierda */
+}
+footer
+{
+    
+    margin: 5px;
+    padding: 5px;
+    width: 99%;
+    height: 50px;
+    text-align: center;
+}
